@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Q&A Bot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📄 PDF Question Answering</h1>
+
+        <form method="POST" enctype="multipart/form-data">
+            <label>Upload PDF</label>
+            <input type="file" name="pdf" required>
+
+            <label>Ask a Question</label>
+            <input type="text" name="question" placeholder="Enter your question" required>
+
+            <button type="submit">Ask</button>
+        </form>
+
+        {% if answer %}
+        <div class="answer">
+            <h3>Answer:</h3>
+            <p>{{ answer }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
